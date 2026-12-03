@@ -1,0 +1,8 @@
+# Dependency install scripts are denied unless listed as true here.
+# - better-sqlite3: native addon behind Tina's search index, which this site does not configure
+# - core-js: postinstall only prints a funding notice
+# - esbuild: postinstall only validates the binary that ships in the platform package
+allowBuilds:
+  better-sqlite3: false
+  core-js: false
+  esbuild: false
