@@ -1,4 +1,6 @@
 import Image, { StaticImageData } from "next/image";
+import { CloudinaryImage } from "@/components/CloudinaryImage";
+import { isCloudinaryUrl } from "@/utils/cloudinary";
 
 export type HeroSectionProps = {
 	image: StaticImageData | string;
@@ -8,6 +10,9 @@ export type HeroSectionProps = {
 };
 
 export const HeroSection = ({ image, title, subtitle, content }: HeroSectionProps) => {
+	// Heroes hosted on Cloudinary are resized by Cloudinary; anything else uses the default optimizer.
+	const HeroImage = typeof image === "string" && isCloudinaryUrl(image) ? CloudinaryImage : Image;
+
 	return (
 		<div className="relative bg-grayPrimary">
 			<div className=" inset-x-0 bottom-0 h-2/3 " />
@@ -21,7 +26,7 @@ export const HeroSection = ({ image, title, subtitle, content }: HeroSectionProp
             before:to-transparent
             before:opacity-90 md:before:opacity-80"
 			>
-				<Image
+				<HeroImage
 					alt={`${title}, ${subtitle}`}
 					src={image}
 					height={450}
