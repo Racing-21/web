@@ -2,13 +2,14 @@ import client from "../../tina/__generated__/client";
 import { UpcomingEventsCard } from "@/components/UpcomingEventCard";
 import { newsQuery } from "../../tina/queries/newsQueries";
 import { UpcomingEvents } from "@/components/UpcomingEvents";
+import type { TinaMarkdownContent } from "tinacms/dist/rich-text";
 
 type NewsItem = {
 	name: string;
 	slug: string;
 	date: string;
 	shortDescription: string;
-	longDescription: string;
+	longDescription: TinaMarkdownContent;
 	image: string;
 };
 
