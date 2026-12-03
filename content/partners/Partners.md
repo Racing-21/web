@@ -70,5 +70,9 @@ partner:
       Společnost GLOBAL ASSISTANCE a.s. byla založena v roce 2004 a je součástí mezinárodního koncernu Vienna Insurance Group. Od svého vzniku má zavedený systém řízení jakosti ISO 9001 se záměrem trvale dosahovat zvyšování kvality poskytovaných služeb a zajišťovat spokojenost svých zákazníků. Srdcem společnosti je asistenční centrum, které pracuje v nepřetržitém provozu a zajišťuje komplexní asistenční služby na území ČR i mezinárodně.
     link: 'https://www.globalassistance.cz/'
     logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1732108960/GlobalAssistance_l6wcu3.svg'
+  - name: Servind Standox
+    description: ''
+    link: 'https://www.servind.cz/'
+    logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796309679/servindStandox_jqwnkm.svg'
 ---
 
