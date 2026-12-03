@@ -15,7 +15,7 @@ partner:
   - name: Turatello
     description: ''
     link: 'https://turatello-privesy.cz/'
-    logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796307859/Turatello_logo_def_omeiev.webp'
+    logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796308975/turatello_zthmty.svg'
   - name: Office Centrum Kolbenova
     description: ''
     link: /
