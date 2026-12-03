@@ -8,7 +8,8 @@ import { EnvironmentProvider } from "@/components/EnvironmentProvider";
 
 // If loading a variable font, you don't need to specify the font weight
 const inter = Inter({
-	subsets: ["latin"],
+	// latin-ext carries the Czech glyphs; listing it here preloads that file
+	subsets: ["latin", "latin-ext"],
 	display: "swap",
 });
 
