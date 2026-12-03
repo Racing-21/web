@@ -1,6 +1,7 @@
 ---
 partner:
   - name: Zalla
+    description: ''
     link: /
     logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1777370361/ZALLA_logo_krivky_jakvtm.svg'
   - name: SAG
@@ -14,7 +15,7 @@ partner:
   - name: Turatello
     description: ''
     link: 'https://turatello-privesy.cz/'
-    logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1744646049/loga_LR21-13_w0dgxs.svg'
+    logo: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796307859/Turatello_logo_def_omeiev.webp'
   - name: Office Centrum Kolbenova
     description: ''
     link: /
