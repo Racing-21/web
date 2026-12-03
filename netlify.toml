@@ -2,6 +2,10 @@
     command = "npm run build"
     publish = ".next"
 
+[build.environment]
+    # @tinacms/cli 4.x refuses to start on Node older than 22
+    NODE_VERSION = "24"
+
 [[redirects]]
     from = '/api/*'
     to = '/.netlify/functions/api/:splat'
