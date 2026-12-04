@@ -18,6 +18,24 @@ aktuality:
 
       Naproti tomu třetí týmová posádka ve složení Jiří Káňa a Dominik Slováček po celou dobu soutěže bojovala ve vyrovnaném duelu s vozem Opel Kadett C GT/E o celkové vítězství v kategorii historiků. Nakonec skončila po skvělém výkonu na druhém místě v klasifikaci RSS historiků se ztrátou pouhých osmi desetin sekundy a získala prvenství ve třídě 2B.
     image: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372710/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8304_oze98g.jpg'
+    gallery:
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796373114/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8315_md5egu.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796373078/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-6671_lzifzf.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796373050/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-6655_umjaz3.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796373020/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-6653_xwlphu.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372979/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-6272_jtxdrl.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372962/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-5384_zzestr.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372944/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-5299_wwdnc6.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372912/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-4638_r6ftsr.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372889/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-3736_cwbj3d.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372869/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-3639_k7fnlm.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372835/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-3181_r94wj0.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372808/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-3164_egasli.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372777/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-2066_ac29pd.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372729/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8315_h0rmxa.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372710/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8304_oze98g.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372688/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8270_qizsfs.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372667/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8260_wvv6fx.jpg'
   - name: Na 44. Silmet Rally Příbram přijede tým Racing 21 v nejsilnější sestavě
     slug: Rally-Pribram-2025-priprava
     date: 2025-07-22T22:00:00.000Z
