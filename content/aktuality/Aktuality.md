@@ -3,6 +3,7 @@ aktuality:
   - name: Vojtěch Štajf v roli předjezdce na Středoevropské rally
     slug: CER-25
     coverImageAlignment: center
+    date: 2025-10-08T08:52:11.563Z
     shortDescription: 'Zkušený soutěžní jezdec Vojtěch Štajf se připravuje na start CER WRC 2025 (Central European Rally), a to pro něj v neobvyklé roli předjezdce.'
     longDescription: |
       K této netradiční roli v rámci soutěže, započítávané do seriálu mistrovství světa v rallye přizval jako navigátorku Marcelu Dolečkovou. V minulosti spolu úspěšně absolvovali mnoho soutěží v různých šampionátech.
