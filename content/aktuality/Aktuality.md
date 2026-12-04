@@ -2,6 +2,7 @@
 aktuality:
   - name: Štajf i po Vyškově hájí stříbrnou pozici v Poháru 2+
     slug: Rally-Vyskov-2026
+    coverImageAlignment: center
     date: 2026-09-09T11:06:42.244Z
     shortDescription: 'Dvojice Vojtěch Štajf – František Rajnoha na ní s vozem Škoda Fabia RS Rally2 obsadila výtečnou čtvrtou příčku, čímž notně posílila své šance na velký úspěch v celoročním hodnocení tohoto prestižního seriálu jednodenních soutěží.'
     longDescription: |
