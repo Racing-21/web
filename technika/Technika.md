@@ -23,6 +23,8 @@ technika:
     tires:
       dimensions_front: Pirelli 225/45-R13
       dimensions_rear: Pirelli 225/45-R13
+    images:
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370627/cars/Ascona/bohemia-rally-26-0293_soed3r.jpg'
   - name: Toyota Celica GT-Four ST165
     slug: toyota-celica-gt-four-st165
     general:
@@ -58,12 +60,9 @@ technika:
       dimensions_front: Pirelli 225/45 R16
       dimensions_rear: Pirelli 225/45 R16
     images:
-      - >-
-        https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847701/toyota_6_zukcni.webp
-      - >-
-        https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847738/toyota_8_uefkim.webp
-      - >-
-        https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847879/toyota_12_tso8wo.webp
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847701/toyota_6_zukcni.webp'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847738/toyota_8_uefkim.webp'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847879/toyota_12_tso8wo.webp'
   - name: Opel Kadett C GT/E
     slug: opel-kadett-C-GT-E
     general:
@@ -94,7 +93,6 @@ technika:
       dimensions_front: Pirelli 225/45-R13
       dimensions_rear: Pirelli 225/45-R13
     images:
-      - >-
-        https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847073/cadet_1_kz9pjf.webp
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847073/cadet_1_kz9pjf.webp'
 ---
 
