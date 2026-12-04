@@ -1,4 +1,5 @@
 import { Collection } from "tinacms";
+import { requiredDate } from "./validators";
 
 export const UpcomingEventsCollection: Collection = {
 	name: "upcomingEvents",
@@ -32,10 +33,7 @@ export const UpcomingEventsCollection: Collection = {
 					ui: {
 						dateFormat: "YYYY-MM-DD",
 						timeFormat: "HH:mm",
-						validate: () => {
-							// Disable date validation to allow future dates
-							return undefined;
-						},
+						validate: requiredDate,
 					},
 				},
 				{
