@@ -17,7 +17,7 @@ aktuality:
       Na stejné rychlostní zkoušce odstoupila pro technickou závadu záhy také druhá posádka týmu ACCR Racing21 – Vladimír Zelinka a Matylda Štajfová. Na divácky oblíbeném Dublovickém skoku praskla u historického vozu Opel Ascona A hnací hřídel a posádka se musela se soutěží rozloučit.
 
       Naproti tomu třetí týmová posádka ve složení Jiří Káňa a Dominik Slováček po celou dobu soutěže bojovala ve vyrovnaném duelu s vozem Opel Kadett C GT/E o celkové vítězství v kategorii historiků. Nakonec skončila po skvělém výkonu na druhém místě v klasifikaci RSS historiků se ztrátou pouhých osmi desetin sekundy a získala prvenství ve třídě 2B.
-    image: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796373078/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-6671_lzifzf.jpg'
+    image: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796372710/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20P%C5%99%C3%ADbram%202025/rally-pribram-25-8304_oze98g.jpg'
   - name: Na 44. Silmet Rally Příbram přijede tým Racing 21 v nejsilnější sestavě
     slug: Rally-Pribram-2025-priprava
     date: 2025-07-22T22:00:00.000Z
