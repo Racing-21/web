@@ -1,5 +1,6 @@
 import { Collection } from "tinacms";
 import { BulkImageSelector } from "@/components/BulkImageSelector";
+import { requiredDate } from "./validators";
 
 export const NewsCollection: Collection = {
 	name: "aktuality",
@@ -58,10 +59,7 @@ export const NewsCollection: Collection = {
 					ui: {
 						dateFormat: "YYYY-MM-DD",
 						timeFormat: "HH:mm",
-						validate: () => {
-							// Disable date validation to allow future dates
-							return undefined;
-						},
+						validate: requiredDate,
 					},
 				},
 				{

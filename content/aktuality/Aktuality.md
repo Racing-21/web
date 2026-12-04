@@ -104,6 +104,7 @@ aktuality:
   - name: Štajf s Rajnohou na Kopné těsně pod stupni vítězů
     slug: Rallysprint-Kopna-2026
     coverImageAlignment: center
+    date: 2026-12-04T10:41:00.000Z
     shortDescription: 'Úspěšné vystoupení na tradičním Rallysprintu Kopná mají za sebou Vojtěch Štajf s Františkem Rajnohou, kteří v barvách týmu Racing21 obsadili pátou příčku absolutního pořadí soutěže.'
     longDescription: |
       Po dvou podnicích seriálu Poháru 2+ se tato posádka, závodící s vozem Škoda Fabia RS Rally2, posunula už na medailové příčky průběžného celoročního hodnocení.
