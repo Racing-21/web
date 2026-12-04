@@ -1484,6 +1484,7 @@ aktuality:
   - name: Souboj o stříbro se přesouvá do Vsetína
     slug: Rally-Vyskov-25-Po
     coverImageAlignment: center
+    date: 2025-09-10T08:35:29.243Z
     shortDescription: Posádka týmu ACCR Lak Racing21 Vojtěch Štajf a František Rajnoha obsadila v cíli Rally Vyškov celkové osmé místo.
     longDescription: |
       Letošní sezóna jednodenních podniků vstoupila o víkendu do své závěrečné části a v předposlední soutěži – Rally Vyškov – se rozhodovalo mimo jiné o bodech do klasifikace Poháru 2+.
@@ -1496,5 +1497,22 @@ aktuality:
 
       „Už jen pohled na zablácená auta na cílové rampě prozrazuje, že šest dnešních rychlostních zkoušek bylo opravdu výzvou pro nás všechny. Včerejší déšť změnil některá místa na erzetách doslova na kluziště, kde bylo auto často těžko ovladatelné. Věděl jsem, že v téhle jezdecké konkurenci nebude Vyškov jednoduchou soutěží, ale nakonec jsme se s Frantou zaměřili hlavně na udržení pozice před Karlem Kupcem s Petrou Kamencovou, kteří jsou našimi rivaly v průběžném pořadí Poháru 2+. A málem nám ten závěr nevyšel,“ naznačil v cíli Vojtěch Štajf a dodal: „V poslední šesté erzetě jsem se hodně snažil udržet tempo, ale na rovném úseku jsem z rychlosti okolo 175 km/h nedobrzdil do blížící se ostré pravé zatáčky. Výsledkem byl nechtěný výlet do oranice, který nás stál hodně času. Ale protože v závěru soutěže měl na trati problémy i Karel, skončili jsme nakonec před nimi. Celkově nám to tedy dává šanci zabojovat o stříbro v letošní sezóně na poslední soutěži ve Vsetíně. A o to se určitě pokusíme.“
     image: 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376834/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-3037_ee64oc.jpg'
+    gallery:
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376885/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-9776_v4kmfh.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376870/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-9172_o3qalk.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376861/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-8307_bhkulk.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376841/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-3172_b2gvu6.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376848/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-5614_gsp8zq.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376855/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-6664_fjn7wn.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376834/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-3037_ee64oc.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376826/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-2993_qrcarl.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376821/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-2867_cec1vi.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376799/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-1594_k4gsb8.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376808/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-1783_fprj4w.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376816/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-2094_tcrysl.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376794/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-1404_qckv8i.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376788/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-0301_ioa4bc.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376779/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-0273_chzisf.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376772/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-0127_wsjuvf.jpg'
 ---
 
