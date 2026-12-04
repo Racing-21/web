@@ -24,6 +24,7 @@ aktuality:
       - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796386219/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Vyskov%20%202026/rally-vyskov-26-1822_zs5e38.jpg'
   - name: Štajf navázal na své minulé příbramské úspěchy
     slug: Rally-Pribram-2026
+    coverImageAlignment: center
     date: 2026-08-27T11:04:53.482Z
     shortDescription: Posádka Vojtěch Štajf – František Rajnoha v Příbrami předvedla s vozem Škoda Fabia RS Rally2 v barvách týmu Lak Racing 21 velmi kvalitní výkon a pro Pohár 2+ si v silné konkurenci připsala cenné body za třetí příčku.
     longDescription: |
