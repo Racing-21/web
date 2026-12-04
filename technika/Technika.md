@@ -24,9 +24,9 @@ technika:
       dimensions_front: Pirelli 225/45-R13
       dimensions_rear: Pirelli 225/45-R13
     images:
-      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370906/cars/Ascona/rallye-sumava-vltava-26-4461_tldvgy.jpg'
-      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370866/cars/Ascona/1z7a8006_vc4erw.jpg'
       - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370627/cars/Ascona/bohemia-rally-26-0293_soed3r.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370866/cars/Ascona/1z7a8006_vc4erw.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796370906/cars/Ascona/rallye-sumava-vltava-26-4461_tldvgy.jpg'
   - name: Toyota Celica GT-Four ST165
     slug: toyota-celica-gt-four-st165
     general:
