@@ -102,5 +102,8 @@ technika:
       volume: 1620
       power: 214 kW / 289 k.
       torque: 430 Nm.
+    drivetrain:
+      drive: pohon všech kol 4WD
+      transmission: '5rychlostní převodovka,  manuální sekvenční řazení'
 ---
 
