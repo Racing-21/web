@@ -117,5 +117,8 @@ technika:
     rims:
       dimensions_front: 8"x18" - min. hmotnost 8.9 kg
       dimensions_rear: 8"x18" - min. hmotnost 8.9 kg
+    tires:
+      dimensions_front: '235/40 R18, Pirelli P Zero RA'
+      dimensions_rear: '235/40 R18, Pirelli P Zero RA'
 ---
 
