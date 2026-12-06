@@ -42,7 +42,7 @@ aktuality:
   - name: Štajf v hlavní roli vsetínského dramatu
     slug: Rally-Vsetin-2026
     coverImageAlignment: center
-    date: 2026-10-07T10:30:59.342Z
+    date: 2026-10-07T11:21:21.063Z
     shortDescription: 'Rallysport je sice sportem vytrvalostním, při velké vyrovnanosti špičky ale také v něm může o výsledku rozhodovat jediná chybička.'
     longDescription: |
       Uplynulý víkend se o tom přesvědčili při světovém mistrovství mladý Oliver Solberg, ale také v českém šampionátu jednodenních soutěží zkušený Vojtěch Štajf. Ten po zaváhání v závěru Rally Vsetín přišel o medailové umístění v rámci Poháru 2+.
