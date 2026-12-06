@@ -195,7 +195,6 @@ teamMember:
   - name: Matylda Štajfová
     role:
       - scout
-      - photographer
     sex:
       - F
     _template: backOffice
