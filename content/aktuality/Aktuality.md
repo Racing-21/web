@@ -3,7 +3,7 @@ aktuality:
   - name: Italský úspěch Štajfa se Zelinkou
     slug: RALLY-DEL-BRUNELLO-2026
     coverImageAlignment: center
-    date: 2026-12-01T12:02:42.050Z
+    date: 2026-12-08T12:02:42.050Z
     shortDescription: 'Rally del Brunello byla závěrečným zastavením letošního šotolinového evropského šampionátu rally historických vozů. Posádka Vojtěch Štajf – Vladimír Zelinka dokázala s vozem Toyota Celica GT-4 (ST165) v této bodované klasifikaci zvítězit, přičemž v absolutním pořadí soutěže ji udolaly dvě dvojice zařazené pouze do italského národního mistrovství.'
     longDescription: |
       Rally del Brunello byla závěrečným zastavením letošního šotolinového evropského šampionátu rally historických vozů.
