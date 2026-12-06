@@ -106,7 +106,9 @@ technika:
       drive: pohon všech kol 4WD
       transmission: '5rychlostní převodovka,  manuální sekvenční řazení'
     brakes:
-      type_front: kotoučové brzdy s vnitřním odvětráváním
-      type_rear: kotoučové brzdy s vnitřním odvětráváním
+      type_front: ''
+      type_rear: ''
+      dimensions_front: kotoučové brzdy s vnitřním odvětráváním
+      dimensions_rear: kotoučové brzdy s vnitřním odvětráváním
 ---
 
