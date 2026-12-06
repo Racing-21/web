@@ -195,8 +195,9 @@ teamMember:
   - name: Matylda Štajfová
     role:
       - scout
+      - photographer
     sex:
-      - M
+      - F
     _template: backOffice
   - name: Milana Štajfová
     role:
