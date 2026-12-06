@@ -114,5 +114,8 @@ technika:
       front: vzpěry McPherson
       rear: vzpěry McPherson
       drive: hřebenové s hydraulickým posilovačem
+    rims:
+      dimensions_front: 8"x18" - min. hmotnost 8.9 kg
+      dimensions_rear: 8"x18" - min. hmotnost 8.9 kg
 ---
 
