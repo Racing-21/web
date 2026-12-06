@@ -1,7 +1,7 @@
 ---
 technika:
   - name: Škoda Fabia RS Rally2
-    slug: SKODA-FABIA-RS-RALLY2
+    slug: skoda-fabia-rs-rally2
     general:
       length: 4108
       width: 2569
