@@ -103,7 +103,7 @@ technika:
       width: 2569
       wheelbase: 1820
       weight: 1230
-      body: Upravena pro pohon 4x4
+      body: upravena pro pohon 4x4
     engine:
       volume: 1620
       power: 214 kW / 289 k.
