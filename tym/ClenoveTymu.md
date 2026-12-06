@@ -106,7 +106,6 @@ teamMember:
       - M
     role:
       - founder
-      - navigator
       - driver
     achievements:
       - {}
