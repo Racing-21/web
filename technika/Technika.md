@@ -96,5 +96,11 @@ technika:
       dimensions_rear: Pirelli 225/45-R13
     images:
       - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847073/cadet_1_kz9pjf.webp'
+  - name: Škoda Fabia RS Rally2
+    slug: SKODA-FABIA-RS-RALLY2
+    engine:
+      volume: 1620
+      power: 214 kW / 289 k.
+      torque: 430 Nm.
 ---
 
