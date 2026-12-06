@@ -1,5 +1,39 @@
 ---
 technika:
+  - name: Škoda Fabia RS Rally2
+    slug: SKODA-FABIA-RS-RALLY2
+    general:
+      length: 4108
+      width: 2569
+      wheelbase: 1820
+      weight: 1230
+      body: upravena pro pohon 4x4
+    engine:
+      volume: 1620
+      power: 214 kW / 289 k.
+      torque: 430 Nm.
+    drivetrain:
+      drive: pohon všech kol 4WD
+      transmission: '5rychlostní převodovka,  manuální sekvenční řazení'
+    brakes:
+      type_front: ''
+      type_rear: ''
+      dimensions_front: kotoučové brzdy s vnitřním odvětráváním
+      dimensions_rear: kotoučové brzdy s vnitřním odvětráváním
+    suspension:
+      front: vzpěry McPherson
+      rear: vzpěry McPherson
+      drive: hřebenové s hydraulickým posilovačem
+    rims:
+      dimensions_front: 8"x18" - min. hmotnost 8.9 kg
+      dimensions_rear: 8"x18" - min. hmotnost 8.9 kg
+    tires:
+      dimensions_front: '235/40 R18, Pirelli P Zero RA'
+      dimensions_rear: '235/40 R18, Pirelli P Zero RA'
+    images:
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376885/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-9776_v4kmfh.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796385195/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Pribram%20%202026/rally-pribram-26-8210_ietjou.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796386426/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Vyskov%20%202026/rally-vyskov-26-7619_ppnzav.jpg'
   - name: Opel Ascona A 1900
     slug: opel-ascona-a-1900
     general:
@@ -96,39 +130,5 @@ technika:
       dimensions_rear: Pirelli 225/45-R13
     images:
       - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847073/cadet_1_kz9pjf.webp'
-  - name: Škoda Fabia RS Rally2
-    slug: SKODA-FABIA-RS-RALLY2
-    general:
-      length: 4108
-      width: 2569
-      wheelbase: 1820
-      weight: 1230
-      body: upravena pro pohon 4x4
-    engine:
-      volume: 1620
-      power: 214 kW / 289 k.
-      torque: 430 Nm.
-    drivetrain:
-      drive: pohon všech kol 4WD
-      transmission: '5rychlostní převodovka,  manuální sekvenční řazení'
-    brakes:
-      type_front: ''
-      type_rear: ''
-      dimensions_front: kotoučové brzdy s vnitřním odvětráváním
-      dimensions_rear: kotoučové brzdy s vnitřním odvětráváním
-    suspension:
-      front: vzpěry McPherson
-      rear: vzpěry McPherson
-      drive: hřebenové s hydraulickým posilovačem
-    rims:
-      dimensions_front: 8"x18" - min. hmotnost 8.9 kg
-      dimensions_rear: 8"x18" - min. hmotnost 8.9 kg
-    tires:
-      dimensions_front: '235/40 R18, Pirelli P Zero RA'
-      dimensions_rear: '235/40 R18, Pirelli P Zero RA'
-    images:
-      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376885/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-9776_v4kmfh.jpg'
-      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796385195/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Pribram%20%202026/rally-pribram-26-8210_ietjou.jpg'
-      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796386426/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Vyskov%20%202026/rally-vyskov-26-7619_ppnzav.jpg'
 ---
 
