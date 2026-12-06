@@ -126,5 +126,9 @@ technika:
     tires:
       dimensions_front: '235/40 R18, Pirelli P Zero RA'
       dimensions_rear: '235/40 R18, Pirelli P Zero RA'
+    images:
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796376885/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20%20Vyskov%2025/rally-vyskov-25-9776_v4kmfh.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796385195/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Pribram%20%202026/rally-pribram-26-8210_ietjou.jpg'
+      - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1796386426/Tiskov%C3%A9%20zpr%C3%A1vy%20-%20aktuality/Rally%20Vyskov%20%202026/rally-vyskov-26-7619_ppnzav.jpg'
 ---
 
