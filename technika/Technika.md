@@ -98,6 +98,12 @@ technika:
       - 'https://res.cloudinary.com/dkhdp7qmd/image/upload/v1729847073/cadet_1_kz9pjf.webp'
   - name: Škoda Fabia RS Rally2
     slug: SKODA-FABIA-RS-RALLY2
+    general:
+      length: 4108
+      width: 2569
+      wheelbase: 1820
+      weight: 1230
+      body: Upravena pro pohon 4x4
     engine:
       volume: 1620
       power: 214 kW / 289 k.
