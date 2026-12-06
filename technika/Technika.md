@@ -110,5 +110,9 @@ technika:
       type_rear: ''
       dimensions_front: kotoučové brzdy s vnitřním odvětráváním
       dimensions_rear: kotoučové brzdy s vnitřním odvětráváním
+    suspension:
+      front: vzpěry McPherson
+      rear: vzpěry McPherson
+      drive: hřebenové s hydraulickým posilovačem
 ---
 
