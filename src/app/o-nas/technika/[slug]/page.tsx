@@ -51,6 +51,10 @@ export default async function Page({ params }: { params: { slug: string } }) {
 										alt="Fotografie týmu Racing 21"
 										src={vehicleImages[0]}
 										fill={true}
+										style={{
+											objectPosition:
+												vehicle.previewImageAlignment ?? "center",
+										}}
 										className="h-full w-full object-cover"
 									/>
 								)}

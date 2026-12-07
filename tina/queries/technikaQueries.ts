@@ -55,6 +55,7 @@ export const technikaQuery = `query technika($relativePath: String!) {
 	      dimensions_front
 	      dimensions_rear
 	    }
+	    previewImageAlignment
 	    images
 	  }
   }
