@@ -46,7 +46,7 @@ export const NewsCollection: Collection = {
 							label: "Na střed",
 						},
 						{
-							value: "top",
+							value: "bottom",
 							label: "Na spod",
 						},
 					],
