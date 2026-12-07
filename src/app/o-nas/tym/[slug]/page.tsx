@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 import { PageLayout } from "@/components/layout/PageLayout";
-import client from "../../../../../tina/__generated__/client";
+import { getTeamMembers } from "@/utils/getTeamMembers";
 import {
 	Maybe,
 	TeamMembersTeamMember,
@@ -62,14 +62,10 @@ const AboutText = ({ props }: { props: RichTextProps | undefined }) => {
 };
 
 export default async function Page({ params }: { params: { slug: string } }) {
-	const { data } = await client.queries.teamMembers({ relativePath: "ClenoveTymu.md" });
-
-	if (!data) {
-		return null;
-	}
+	const teamMembers = await getTeamMembers();
 
 	const teamMember: TeamMembersTeamMember | null =
-		data.teamMembers.teamMember?.find((member) => {
+		teamMembers.find((member) => {
 			const normalizedName = normalizeNameForUrlSlug(member?.name);
 			return normalizedName === params.slug;
 		}) ?? null;
@@ -78,7 +74,10 @@ export default async function Page({ params }: { params: { slug: string } }) {
 		return null;
 	}
 
-	const { name, image, achievements, about } = teamMember;
+	const { name, image, about } = teamMember;
+	// An invalid achievement comes back from GraphQL as null; leave it out so the
+	// "Úspěchy" block is not shown with nothing in it.
+	const achievements = teamMember.achievements?.filter((achievement) => achievement !== null);
 
 	return (
 		<>
