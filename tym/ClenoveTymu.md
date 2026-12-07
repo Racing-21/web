@@ -107,8 +107,6 @@ teamMember:
     role:
       - founder
       - driver
-    achievements:
-      - {}
     about: |
       * matematik, ekonom, sociální inovátor
       * spolumajitel závodního týmu Racing21

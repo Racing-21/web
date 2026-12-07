@@ -22,3 +22,24 @@ export const requiredDate = (value: string | undefined): string | undefined => {
 	}
 	return undefined;
 };
+
+/**
+ * List-level validator for a team member's "Úspěchy" (achievements), used as
+ * `ui.validate` on the object list itself.
+ *
+ * Why at list level: clicking "+" on a Tina object list pushes an empty `{}`
+ * item, and that item's own fields (with their `required` checks) are only
+ * mounted once the item is opened. "Add, then save" therefore commits `- {}`;
+ * the null `name`/`year` then fails the team query at build time and
+ * /o-nas/tym cannot prerender. The list field itself is mounted whenever the
+ * member is open, so this check runs on every save.
+ *
+ * `items` is `unknown` because Tina types object-list values as `string[]`,
+ * while at runtime they are arrays of objects.
+ */
+export const requiredAchievementFields = (items: unknown): string | undefined => {
+	if (!Array.isArray(items)) return undefined;
+	const index = items.findIndex((a) => !a?.name || typeof a?.year !== "number");
+	if (index === -1) return undefined;
+	return `Úspěch č. ${index + 1}: vyplňte soutěž a rok, nebo úspěch smažte.`;
+};
