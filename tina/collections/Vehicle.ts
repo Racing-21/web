@@ -226,6 +226,27 @@ export const VehicleCollection: Collection = {
 					],
 				},
 				{
+					type: "string",
+					name: "previewImageAlignment",
+					label: "Zarovnat náhledový obrázek",
+					description:
+						"Náhled je první fotografie. Platí pro kartu ve výpisu i úvodní obrázek detailu.",
+					options: [
+						{
+							value: "top",
+							label: "Nahoru",
+						},
+						{
+							value: "center",
+							label: "Na střed",
+						},
+						{
+							value: "bottom",
+							label: "Dolů",
+						},
+					],
+				},
+				{
 					type: "image",
 					list: true,
 					name: "images",

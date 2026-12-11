@@ -64,6 +64,7 @@ export type Vehicle = {
 	name: string;
 	slug: string;
 	images?: MaybeString | (string | null)[];
+	previewImageAlignment?: MaybeString;
 	general?: Maybe<VehicleGeneralType>;
 	engine?: Maybe<VehicleEngineType>;
 	drivetrain?: Maybe<DrivetrainType>;

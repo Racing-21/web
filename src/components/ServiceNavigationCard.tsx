@@ -9,6 +9,7 @@ export type ServiceNavigationCardProps = {
 	altImageText?: MaybeString;
 	link: string;
 	priority?: boolean;
+	imagePosition?: MaybeString;
 };
 
 export const ServiceNavigationCard = ({
@@ -17,6 +18,7 @@ export const ServiceNavigationCard = ({
 	altImageText,
 	link,
 	priority,
+	imagePosition,
 }: ServiceNavigationCardProps) => {
 	return (
 		<Link
@@ -36,6 +38,7 @@ export const ServiceNavigationCard = ({
 						src={image}
 						layout={"fill"}
 						objectFit={"cover"}
+						style={{ objectPosition: imagePosition ?? "center" }}
 						className="transition-transform duration-200 ease-in-out transform hover:scale-105 "
 						priority={priority ?? false}
 					/>

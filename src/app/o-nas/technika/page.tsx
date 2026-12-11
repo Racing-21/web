@@ -49,6 +49,7 @@ export default async function Page() {
 									vehicle.images?.[0] ??
 									("/placeholder.jpg" as unknown as StaticImageData)
 								}
+								imagePosition={vehicle.previewImageAlignment}
 								priority
 							/>
 						))}
