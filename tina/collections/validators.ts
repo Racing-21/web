@@ -25,27 +25,6 @@ export const requiredDate = (value: string | undefined): string | undefined => {
 	return undefined;
 };
 
-/**
- * List-level validator for a team member's "Úspěchy" (achievements), used as
- * `ui.validate` on the object list itself.
- *
- * Why at list level: clicking "+" on a Tina object list pushes an empty `{}`
- * item, and that item's own fields (with their `required` checks) are only
- * mounted once the item is opened. "Add, then save" therefore commits `- {}`;
- * the null `name`/`year` then fails the team query at build time and
- * /o-nas/tym cannot prerender. The list field itself is mounted whenever the
- * member is open, so this check runs on every save.
- *
- * `items` is `unknown` because Tina types object-list values as `string[]`,
- * while at runtime they are arrays of objects.
- */
-export const requiredAchievementFields = (items: unknown): string | undefined => {
-	if (!Array.isArray(items)) return undefined;
-	const index = items.findIndex((a) => !a?.name || typeof a?.year !== "number");
-	if (index === -1) return undefined;
-	return `Úspěch č. ${index + 1}: vyplňte soutěž a rok, nebo úspěch smažte.`;
-};
-
 type RequiredField = { name: string; label: string };
 
 /**
@@ -91,3 +70,52 @@ export const blockIncompleteItems =
 			return Promise.reject();
 		}
 	};
+
+/**
+ * Finds the first achievement ("Úspěch") of any team member that misses its
+ * name or year and returns a message for the editor, or `undefined` when all
+ * are complete.
+ */
+export const findIncompleteAchievement = (members: unknown): string | undefined => {
+	if (!Array.isArray(members)) return undefined;
+	for (const [memberIndex, member] of members.entries()) {
+		if (!Array.isArray(member?.achievements)) continue;
+		for (const [index, achievement] of member.achievements.entries()) {
+			const missing: string[] = [];
+			if (!achievement?.name) missing.push("soutěž");
+			if (!Number.isFinite(achievement?.year)) missing.push("rok");
+			if (missing.length > 0) {
+				const who = member.name || `Člen týmu č. ${memberIndex + 1}`;
+				const title = achievement?.name ? ` („${achievement.name}“)` : "";
+				return `Neuloženo. ${who}, úspěch č. ${index + 1}${title}: doplňte ${missing.join(" a ")}, nebo úspěch smažte.`;
+			}
+		}
+	}
+	return undefined;
+};
+
+/**
+ * Collection-level `ui.beforeSubmit` that refuses to save the team while any
+ * member has an incomplete achievement.
+ *
+ * Clicking "+" on "Úspěchy" adds an empty `{}` item. Saved like that, its null
+ * `name`/`year` fails the team query and /o-nas/tym cannot prerender.
+ *
+ * Why not `ui.validate` on the list: the new item is empty by definition, so
+ * the form would be invalid at once and Tina would refuse to open the item to
+ * fill it in. The alert and the empty rejection work as in
+ * `blockIncompleteItems`.
+ */
+export const blockIncompleteAchievements = async ({
+	values,
+	cms,
+}: {
+	values: Record<string, unknown>;
+	cms: TinaCMS;
+}): Promise<void> => {
+	const error = findIncompleteAchievement(values.teamMember);
+	if (error) {
+		cms.alerts.error(error);
+		return Promise.reject();
+	}
+};
