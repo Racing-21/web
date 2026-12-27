@@ -1,5 +1,5 @@
 import { Collection } from "tinacms";
-import { requiredAchievementFields } from "./validators";
+import { blockIncompleteAchievements } from "./validators";
 
 enum teamRoles {
 	acceptanceMechanic = "Přijímací technik",
@@ -20,6 +20,9 @@ export const TeamMemberCollection: Collection = {
 	name: "teamMembers",
 	label: "Členové týmu",
 	path: "tym",
+	ui: {
+		beforeSubmit: blockIncompleteAchievements,
+	},
 	fields: [
 		{
 			name: "teamMember",
@@ -93,7 +96,6 @@ export const TeamMemberCollection: Collection = {
 								itemProps: (item: { name?: string }) => {
 									return { label: item?.name || "⚠ Nevyplněný úspěch" };
 								},
-								validate: requiredAchievementFields,
 							},
 							list: true,
 							fields: [
