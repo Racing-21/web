@@ -4,6 +4,7 @@ import { AktualityAktuality } from "../../tina/__generated__/types";
 import { Maybe } from "@/components/VehicleInformationDetail";
 import Link from "next/link";
 import logo from "@/images/logo.png";
+import { formatDate } from "@/utils/date";
 
 export type UpcomingEventCardProps = {
 	post?: Maybe<AktualityAktuality>;
@@ -42,7 +43,7 @@ export const UpcomingEventsCard = ({ post, cardClassName }: UpcomingEventCardPro
 					{post.name}
 				</p>
 				<p className="mt-3 left-0 w-full text-white text-sm mb-1 ">
-					{new Date(post.date).toLocaleDateString()}
+					{formatDate(post.date)}
 				</p>
 				<p className="left-0 w-full text-gray-400 text-sm line-clamp-2">
 					{post.shortDescription}

@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { TinaMarkdown } from "tinacms/dist/rich-text";
 import { PhotoGallery } from "@/components/PhotoGallery";
+import { formatDate } from "@/utils/date";
 import client from "@/../../tina/__generated__/client";
 import { AktualityAktuality } from "@/../../tina/__generated__/types";
 
@@ -99,7 +100,7 @@ const Page: FC<PageProps> = async ({ params }) => {
 
 				<div className="w-full px-6 py-6 mt-2 blogPost max-w-[1200px] m-auto">
 					<h1 className="text-5xl font-bold tracking-tight mb-4">{post?.name}</h1>
-					<p>{post.date && Intl.DateTimeFormat("cs-CZ").format(new Date(post.date))}</p>
+					<p>{post.date && formatDate(post.date)}</p>
 					<TinaMarkdown content={post.longDescription} />
 					<PhotoGallery images={postImages} />
 				</div>
