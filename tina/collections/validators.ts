@@ -96,11 +96,12 @@ export const findIncompleteAchievement = (members: unknown): string | undefined 
 
 /**
  * Finds the first team member without a name and returns a message for the
- * editor, or `undefined` when all have one.
+ * editor, or `undefined` when all have one. A name of only spaces does not
+ * count: the team page would show a card with no name.
  */
 export const findUnnamedMember = (members: unknown): string | undefined => {
 	if (!Array.isArray(members)) return undefined;
-	const index = members.findIndex((member) => !member?.name);
+	const index = members.findIndex((member) => !member?.name?.trim());
 	if (index === -1) return undefined;
 	return `Neuloženo. Člen týmu č. ${index + 1}: doplňte jméno, nebo člena smažte.`;
 };
