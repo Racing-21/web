@@ -95,25 +95,37 @@ export const findIncompleteAchievement = (members: unknown): string | undefined 
 };
 
 /**
+ * Finds the first team member without a name and returns a message for the
+ * editor, or `undefined` when all have one.
+ */
+export const findUnnamedMember = (members: unknown): string | undefined => {
+	if (!Array.isArray(members)) return undefined;
+	const index = members.findIndex((member) => !member?.name);
+	if (index === -1) return undefined;
+	return `Neuloženo. Člen týmu č. ${index + 1}: doplňte jméno, nebo člena smažte.`;
+};
+
+/**
  * Collection-level `ui.beforeSubmit` that refuses to save the team while any
- * member has an incomplete achievement.
+ * member has no name or has an incomplete achievement.
  *
- * Clicking "+" on "Úspěchy" adds an empty `{}` item. Saved like that, its null
- * `name`/`year` fails the team query and /o-nas/tym cannot prerender.
+ * Clicking "+" on "Člen týmu" or "Úspěchy" adds an empty item. Saved like that,
+ * its null `name`/`year` fails the team query and /o-nas/tym cannot prerender.
  *
  * Why not `ui.validate` on the list: the new item is empty by definition, so
  * the form would be invalid at once and Tina would refuse to open the item to
  * fill it in. The alert and the empty rejection work as in
  * `blockIncompleteItems`.
  */
-export const blockIncompleteAchievements = async ({
+export const blockIncompleteTeam = async ({
 	values,
 	cms,
 }: {
 	values: Record<string, unknown>;
 	cms: TinaCMS;
 }): Promise<void> => {
-	const error = findIncompleteAchievement(values.teamMember);
+	const error =
+		findUnnamedMember(values.teamMember) ?? findIncompleteAchievement(values.teamMember);
 	if (error) {
 		cms.alerts.error(error);
 		return Promise.reject();
