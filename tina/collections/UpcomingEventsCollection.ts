@@ -1,11 +1,17 @@
 import { Collection } from "tinacms";
-import { requiredDate } from "./validators";
+import { blockIncompleteItems, requiredDate } from "./validators";
 
 export const UpcomingEventsCollection: Collection = {
 	name: "upcomingEvents",
 	label: "Nadcházející události",
 	path: "content/upcomingEvents",
 	format: "md",
+	ui: {
+		beforeSubmit: blockIncompleteItems("upcomingEvents", [
+			{ name: "name", label: "název" },
+			{ name: "date", label: "datum" },
+		]),
+	},
 	fields: [
 		{
 			name: "upcomingEvents",

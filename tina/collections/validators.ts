@@ -1,3 +1,5 @@
+import type { TinaCMS } from "tinacms";
+
 /**
  * Validator for required Tina `datetime` fields, used as `ui.validate`.
  *
@@ -43,3 +45,49 @@ export const requiredAchievementFields = (items: unknown): string | undefined =>
 	if (index === -1) return undefined;
 	return `Úspěch č. ${index + 1}: vyplňte soutěž a rok, nebo úspěch smažte.`;
 };
+
+type RequiredField = { name: string; label: string };
+
+/**
+ * Finds the first list item that misses one of the `required` fields and
+ * returns a message for the editor, or `undefined` when all are complete.
+ */
+export const findIncompleteItem = (
+	items: unknown,
+	required: RequiredField[],
+): string | undefined => {
+	if (!Array.isArray(items)) return undefined;
+	for (const [index, item] of items.entries()) {
+		const missing = required.filter((field) => !item?.[field.name]);
+		if (missing.length > 0) {
+			const title = item?.name ? ` („${item.name}“)` : "";
+			const labels = missing.map((field) => field.label).join(", ");
+			return `Neuloženo. Položka č. ${index + 1}${title}: doplňte ${labels}, nebo ji smažte.`;
+		}
+	}
+	return undefined;
+};
+
+/**
+ * Collection-level `ui.beforeSubmit` that refuses to save a list with an
+ * incomplete item.
+ *
+ * Why not `ui.validate`: Tina only mounts the fields of the open screen, and
+ * unmounted fields are not validated. An empty item added on the list screen
+ * could still be saved from inside another item, and its null `date` would
+ * then break the build. `beforeSubmit` runs on every save.
+ *
+ * Rejecting stops the save, but Tina does not show the reason, hence the alert.
+ * The rejection is deliberately empty: with a reason, Tina marks the whole form
+ * as invalid and then refuses to open any item, so the editor could not go and
+ * complete the one that is missing something.
+ */
+export const blockIncompleteItems =
+	(listName: string, required: RequiredField[]) =>
+	async ({ values, cms }: { values: Record<string, unknown>; cms: TinaCMS }): Promise<void> => {
+		const error = findIncompleteItem(values[listName], required);
+		if (error) {
+			cms.alerts.error(error);
+			return Promise.reject();
+		}
+	};

@@ -2,6 +2,7 @@ import client from "../../tina/__generated__/client";
 import { upcomingEventsQuery } from "../../tina/queries/upcomingEventsQueries";
 import { Card } from "@/components/Card";
 import { CalendarIcon } from "@heroicons/react/24/outline";
+import { formatDate } from "@/utils/date";
 
 type EventItem = {
 	name: string;
@@ -62,7 +63,7 @@ export async function UpcomingEvents() {
 							<p className="text-white font-semibold">{event.name}</p>
 						</div>
 						<p className="text-gray-300 text-sm mt-1">
-							{new Date(event.date).toLocaleDateString("cs-CZ", {
+							{formatDate(event.date, {
 								year: "numeric",
 								month: "long",
 								day: "numeric",

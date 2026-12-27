@@ -3,6 +3,7 @@ import { UpcomingEventsCard } from "@/components/UpcomingEventCard";
 import { newsQuery } from "../../tina/queries/newsQueries";
 import { UpcomingEvents } from "@/components/UpcomingEvents";
 import type { TinaMarkdownContent } from "tinacms/dist/rich-text";
+import { sortNewestFirst } from "@/utils/date";
 
 type NewsItem = {
 	name: string;
@@ -26,8 +27,10 @@ export async function NewsSection({ numberOfNews }: { numberOfNews?: number }) {
 		return null;
 	}
 
+	const news: NewsItem[] = sortNewestFirst(data.aktuality.aktuality ?? []);
+
 	if (numberOfNews) {
-		const latestNews: NewsItem[] = data.aktuality.aktuality?.slice(0, numberOfNews);
+		const latestNews = news.slice(0, numberOfNews);
 
 		return (
 			<div
@@ -36,7 +39,7 @@ export async function NewsSection({ numberOfNews }: { numberOfNews?: number }) {
 				<div
 					className={"md:col-span-2 lg:col-span-4 grid-cols-1 lg:grid-cols-2 grid gap-4"}
 				>
-					{latestNews?.map((post) => (
+					{latestNews.map((post) => (
 						<UpcomingEventsCard
 							post={post}
 							key={`${post?.name}-${post?.date}-${post?.slug}`}
@@ -52,7 +55,7 @@ export async function NewsSection({ numberOfNews }: { numberOfNews?: number }) {
 
 	return (
 		<div className={"grid grid-cols-1 md:grid-cols-3 gap-4 rounded-lg"}>
-			{data.aktuality.aktuality?.map((post: NewsItem) => (
+			{news.map((post) => (
 				<UpcomingEventsCard post={post} key={`${post?.name}-${post?.date}-${post?.slug}`} />
 			))}
 		</div>

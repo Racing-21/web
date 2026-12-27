@@ -1,11 +1,19 @@
 import { Collection } from "tinacms";
 import { BulkImageSelector } from "@/components/BulkImageSelector";
-import { requiredDate } from "./validators";
+import { toDayOnly } from "@/utils/date";
+import { blockIncompleteItems, requiredDate } from "./validators";
 
 export const NewsCollection: Collection = {
 	name: "aktuality",
 	label: "Aktuality",
 	path: "content/aktuality",
+	ui: {
+		beforeSubmit: blockIncompleteItems("aktuality", [
+			{ name: "name", label: "titulek" },
+			{ name: "slug", label: "URL název" },
+			{ name: "date", label: "datum" },
+		]),
+	},
 	fields: [
 		{
 			name: "aktuality",
@@ -17,6 +25,8 @@ export const NewsCollection: Collection = {
 					// Field values are accessed by item?.<Field name>
 					return { label: item?.name };
 				},
+				// Tina shows today in an empty date field without storing it
+				defaultItem: () => ({ date: toDayOnly(new Date().toISOString()) }),
 			},
 			fields: [
 				{
@@ -57,8 +67,9 @@ export const NewsCollection: Collection = {
 					label: "Datum",
 					required: true,
 					ui: {
+						// No timeFormat: only the day matters, so the time picker is hidden
 						dateFormat: "YYYY-MM-DD",
-						timeFormat: "HH:mm",
+						parse: (value: string) => value && toDayOnly(value),
 						validate: requiredDate,
 					},
 				},
