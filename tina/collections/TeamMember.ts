@@ -1,5 +1,5 @@
 import { Collection } from "tinacms";
-import { blockIncompleteAchievements } from "./validators";
+import { blockIncompleteTeam } from "./validators";
 
 enum teamRoles {
 	acceptanceMechanic = "Přijímací technik",
@@ -16,12 +16,26 @@ enum teamRoles {
 	founder = "Zakladatel týmu",
 }
 
+// A member just added with "+" is an empty item, so every field can be missing.
+type TeamMemberItem = { name?: string; role?: string[] };
+
+/**
+ * Label of a member in the admin list, e.g. "NAVIGÁTOR - Jana Nová".
+ *
+ * Tina calls `itemProps` while rendering the list, so an exception here takes
+ * down the whole admin screen, not just one row.
+ */
+const memberLabel = (role: string | undefined, name: string | undefined): string => {
+	const title = name || "⚠ Nevyplněný člen týmu";
+	return role ? `${role.toUpperCase()} - ${title}` : title;
+};
+
 export const TeamMemberCollection: Collection = {
 	name: "teamMembers",
 	label: "Členové týmu",
 	path: "tym",
 	ui: {
-		beforeSubmit: blockIncompleteAchievements,
+		beforeSubmit: blockIncompleteTeam,
 	},
 	fields: [
 		{
@@ -34,10 +48,10 @@ export const TeamMemberCollection: Collection = {
 					name: "racingTeam",
 					label: "Závodníci",
 					ui: {
-						itemProps: (item: { name: string; role: string[] }) => {
-							const role = teamRoles[item.role[0] as keyof typeof teamRoles];
-
-							return { label: `${role.toUpperCase()} - ${item.name}` };
+						itemProps: (item: TeamMemberItem) => {
+							const role = item?.role?.[0];
+							const roleLabel = teamRoles[role as keyof typeof teamRoles] ?? role;
+							return { label: memberLabel(roleLabel, item?.name) };
 						},
 					},
 					fields: [
@@ -142,12 +156,8 @@ export const TeamMemberCollection: Collection = {
 					name: "backOffice",
 					label: "Realizační tým",
 					ui: {
-						itemProps: (item: { name: string; role: string[] }) => {
-							const initialRoles = item.role;
-							const role = initialRoles
-								? [item.role[0] as keyof typeof teamRoles]
-								: null;
-							return { label: `${role ? role[0].toUpperCase() : ""} - ${item.name}` };
+						itemProps: (item: TeamMemberItem) => {
+							return { label: memberLabel(item?.role?.[0], item?.name) };
 						},
 					},
 					fields: [
