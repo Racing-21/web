@@ -4,7 +4,7 @@ import { PageLayout } from "@/components/layout/PageLayout";
 import { getTeamMembers } from "@/utils/getTeamMembers";
 import {
 	Maybe,
-	TeamMembersTeamMember,
+	TeamMembersTeamMemberRacingTeam,
 	TeamMembersTeamMemberRacingTeamAchievements,
 } from "../../../../../tina/__generated__/types";
 import { HeroSection } from "@/components/HeroSection";
@@ -64,13 +64,15 @@ const AboutText = ({ props }: { props: RichTextProps | undefined }) => {
 export default async function Page({ params }: { params: { slug: string } }) {
 	const teamMembers = await getTeamMembers();
 
-	const teamMember: TeamMembersTeamMember | null =
-		teamMembers.find((member) => {
-			const normalizedName = normalizeNameForUrlSlug(member?.name);
-			return normalizedName === params.slug;
-		}) ?? null;
+	// Only racing members have a profile. The same person can also be listed in the
+	// back office, so match the name among racing members only.
+	const teamMember = teamMembers.find(
+		(member): member is TeamMembersTeamMemberRacingTeam =>
+			member.__typename === "TeamMembersTeamMemberRacingTeam" &&
+			normalizeNameForUrlSlug(member.name) === params.slug,
+	);
 
-	if (!teamMember || teamMember.__typename !== "TeamMembersTeamMemberRacingTeam") {
+	if (!teamMember) {
 		return null;
 	}
 

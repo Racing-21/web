@@ -26,7 +26,7 @@ type TeamMemberItem = { name?: string; role?: string[] };
  * down the whole admin screen, not just one row.
  */
 const memberLabel = (role: string | undefined, name: string | undefined): string => {
-	const title = name || "⚠ Nevyplněný člen týmu";
+	const title = name?.trim() || "⚠ Nevyplněný člen týmu";
 	return role ? `${role.toUpperCase()} - ${title}` : title;
 };
 
